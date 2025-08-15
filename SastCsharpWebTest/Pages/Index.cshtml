@@ -1,0 +1,35 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h1 class="text-center display-6">Welcome to Sast C# Web Test!</h1>
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+            <p class="lead mt-3">Guide</p>
+            <p>如果你成功看到此界面，你已经超越90%的人了！请继续努力！</p>
+            <p>ASP .NET Core是一个高性能Web应用程序框架，它间接促成了C#在Web方向广阔的应用前景。</p>
+            <p>如页面上所示，在导航栏上有<b>Home</b>与<b>Friend</b>两个标签。</p>
+            <p>在<b>Friend</b>页面中，有三条Friend记录。在上方具有<b>Create New</b>选项。<p />
+            <p>每条记录都有<b>Edit</b>、<b>Details</b>、<b>Delete</b>三个选项。</p>
+            <p class="lead mt-3">Basic Task （必选题）</p>
+            <p><b>Delete</b>选项的基本逻辑已经完成，但因为一处错误而无法正常工作，请找到并修复它。</p>
+            <p><b>Edit</b>选项与<b>Create New</b>选项皆未完成，请完善这两项功能。</p>
+            <p>在上述功能正常的前提下，请添加一条或数条你喜欢的Friend。</p>
+            <p class="mt-3 lead">Bonus Task（附加题）</p>
+            <p><b>①数据处理：</b>现在，Friends的信息都保存在Json文件中，请将这些信息迁移到数据库中，并完成基础增删查改功能。</p>
+            <p class="ms-5">
+                相关技术参考：
+                <a href="https://learn.microsoft.com/zh-cn/ef/core/" target="_blank">EF Core</a> |
+                <a href="https://learn.microsoft.com/zh-cn/dotnet/csharp/linq/" target="_blank">LINQ</a>
+            </p>
+            <p><b>②用户管理：</b>在<b>数据处理</b>完成的前提下，请建立用户系统，使不同用户可以有自己的Friends。</p>
+            <p class="ms-5">
+                相关技术参考：
+                <a href="https://learn.microsoft.com/zh-cn/aspnet/core/security/authentication/identity" target="_blank">Identity</a>
+            </p>
+        </div>
+    </div>
+</div>

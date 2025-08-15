@@ -1,0 +1,45 @@
+@page
+@model SastCsharpWebTest.Pages.HelpModel
+@{
+    ViewData["Title"] = "Help";
+}
+
+<h1 class="text-center">@ViewData["Title"]</h1>
+
+<div class="container my-5">
+    <p class="lead text-center">Reach out to C# group leader <b>Ptilopsis</b> for assistance.</p>
+    
+    <div class="card mx-auto my-4" style="max-width: 500px;">
+        <div class="card-header bg-primary text-white">
+            <h5 class="card-title mb-0">C# Group Members' QQ:</h5>
+        </div>
+        <div class="card-body">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item"><strong>Ptilopsis:</strong> 1405469851</li>
+                <li class="list-group-item"><strong>Futurefe:</strong> 2670708587</li>
+                <li class="list-group-item"><strong>Group QQ:</strong> 934661630</li>
+            </ul>
+        </div>
+    </div>
+    
+    <p class="mt-5 lead text-center">Or you can choose to consult the official documentation.</p>
+    
+    <div class="text-center mt-3">
+        <a href="https://learn.microsoft.com/zh-cn/aspnet/core/?view=aspnetcore-9.0" 
+           class="btn btn-outline-primary" 
+           target="_blank">
+            Visit the .NET official website
+        </a>
+    </div>
+</div>
+
+<style>
+    .card {
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+    
+    .card:hover {
+        box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+</style>
